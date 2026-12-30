@@ -1,0 +1,347 @@
+/* ==========================================================================
+   Palette sombre contrastée & accessible (WCAG AA / AAA)
+   Âme : #201335 | Fond : #0f0c14 | Primary : #b8a1f5
+   À charger APRÈS bootstrap.min.css
+   ========================================================================== */
+
+:root {
+  /* === Couleur d'origine conservée pour les accents de fond === */
+  --brand-deep: #201335;
+
+  /* === Surfaces (désaturées, lisibles sur la durée) === */
+  --surface-0: #0f0c14; /* body */
+  --surface-1: #181322; /* navbar & colonne principale */
+  --surface-2: #211a2e; /* cartes du stepper */
+  --surface-3: #2b223b; /* sous-blocs internes */
+
+  /* === Textes & bordures === */
+  --text-main: #f4f1fa;
+  --text-muted: #b2a6c9;
+  --border-subtle: rgba(220, 210, 245, 0.12);
+  --border-strong: rgba(220, 210, 245, 0.24);
+
+  /* === Variables globales Bootstrap === */
+  --bs-body-bg: var(--surface-0);
+  --bs-body-color: var(--text-main);
+
+  --bs-primary: #b8a1f5;
+  --bs-primary-rgb: 184, 161, 245;
+  --primary-hover: #c9b8f8;
+  --primary-active: #9d82eb;
+
+  --bs-secondary: #2b223b;
+  --bs-secondary-rgb: 43, 34, 59;
+  --secondary-hover: #382d4d;
+  --secondary-active: #211a2e;
+
+  --bs-success: #4fd1a5;
+  --bs-success-rgb: 79, 209, 165;
+
+  --bs-info: #7db4ff;
+  --bs-info-rgb: 125, 180, 255;
+
+  --bs-warning: #f5b951;
+  --bs-warning-rgb: 245, 185, 81;
+
+  --bs-danger: #f2748b;
+  --bs-danger-rgb: 242, 116, 139;
+
+  --bs-light: #f4f1fa;
+  --bs-light-rgb: 244, 241, 250;
+
+  --bs-dark: #0f0c14;
+  --bs-dark-rgb: 15, 12, 20;
+
+  /* === Nuances subtiles Bootstrap === */
+  --bs-primary-text-emphasis: #d9ccfa;
+  --bs-primary-bg-subtle: rgba(184, 161, 245, 0.12);
+  --bs-primary-border-subtle: rgba(184, 161, 245, 0.28);
+
+  /* === Liens & focus === */
+  --bs-link-color: #c9b8f8;
+  --bs-link-color-rgb: 201, 184, 248;
+  --bs-link-hover-color: #e5dcff;
+  --bs-link-hover-color-rgb: 229, 220, 255;
+  --bs-focus-ring-color: rgba(184, 161, 245, 0.45);
+}
+
+/* ==========================================================================
+   Base, scroll fluide & décalage ancres (#section)
+   ========================================================================== */
+html {
+  scroll-padding-top: 120px;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--surface-0);
+  color: var(--text-main);
+}
+
+hr {
+  border-color: var(--border-subtle);
+  opacity: 1;
+}
+
+p,
+.card-text {
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
+   Surfaces & couleurs utilitaires
+   ========================================================================== */
+.bg-1 {
+  background-color: var(--surface-1) !important;
+  color: var(--text-main);
+  border: 1px solid var(--border-subtle);
+}
+
+.bg-2 {
+  background-color: var(--surface-2) !important;
+  color: var(--text-main);
+  border: 1px solid var(--border-subtle);
+}
+
+.bg-3 {
+  background-color: var(--surface-3) !important;
+  color: var(--text-main);
+  border: 1px solid var(--border-subtle);
+}
+
+.bg-primary {
+  background-color: var(--bs-primary) !important;
+  color: var(--surface-0) !important;
+}
+
+.bg-secondary {
+  background-color: var(--bs-secondary) !important;
+  color: var(--text-main) !important;
+}
+
+.text-primary {
+  color: var(--bs-primary) !important;
+}
+
+.text-secondary {
+  color: var(--text-muted) !important;
+}
+
+/* ==========================================================================
+   Boutons (Bootstrap 5 .btn-* et Bootstrap 6 .theme-*)
+   Contraste : texte #0f0c14 sur lavande #b8a1f5 = 8,7:1 (WCAG AAA)
+   ========================================================================== */
+.btn-primary,
+.btn-solid.theme-primary,
+.theme-primary {
+  --bs-btn-color: var(--surface-0);
+  --bs-btn-bg: var(--bs-primary);
+  --bs-btn-border-color: var(--bs-primary);
+  --bs-btn-hover-color: var(--surface-0);
+  --bs-btn-hover-bg: var(--primary-hover);
+  --bs-btn-hover-border-color: var(--primary-hover);
+  --bs-btn-active-color: var(--surface-0);
+  --bs-btn-active-bg: var(--primary-active);
+  --bs-btn-active-border-color: var(--primary-active);
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+  color: var(--surface-0);
+  font-weight: 600;
+}
+
+.btn-primary:hover,
+.btn-solid.theme-primary:hover,
+.theme-primary:hover {
+  background-color: var(--primary-hover);
+  border-color: var(--primary-hover);
+  color: var(--surface-0);
+}
+
+.btn-primary:active,
+.btn-solid.theme-primary:active,
+.theme-primary:active {
+  background-color: var(--primary-active);
+  border-color: var(--primary-active);
+  color: var(--surface-0);
+}
+
+.btn-secondary,
+.btn-solid.theme-secondary,
+.theme-secondary {
+  --bs-btn-color: var(--text-main);
+  --bs-btn-bg: var(--bs-secondary);
+  --bs-btn-border-color: var(--border-subtle);
+  --bs-btn-hover-color: #ffffff;
+  --bs-btn-hover-bg: var(--secondary-hover);
+  --bs-btn-hover-border-color: var(--border-strong);
+  --bs-btn-active-color: #ffffff;
+  --bs-btn-active-bg: var(--secondary-active);
+  --bs-btn-active-border-color: var(--border-strong);
+  background-color: var(--bs-secondary);
+  border-color: var(--border-subtle);
+  color: var(--text-main);
+}
+
+.btn-secondary:hover,
+.btn-solid.theme-secondary:hover,
+.theme-secondary:hover {
+  background-color: var(--secondary-hover);
+  border-color: var(--border-strong);
+  color: #ffffff;
+}
+
+.btn-secondary:active,
+.btn-solid.theme-secondary:active,
+.theme-secondary:active {
+  background-color: var(--secondary-active);
+  border-color: var(--border-strong);
+  color: #ffffff;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--bs-primary);
+  --bs-btn-border-color: rgba(184, 161, 245, 0.5);
+  --bs-btn-hover-color: var(--surface-0);
+  --bs-btn-hover-bg: var(--bs-primary);
+  --bs-btn-hover-border-color: var(--bs-primary);
+  color: var(--bs-primary);
+  border-color: rgba(184, 161, 245, 0.5);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+  color: var(--surface-0);
+}
+
+/* ==========================================================================
+   Navbar & liens (fond bien sombre + contraste net sur chaque lien)
+   ========================================================================== */
+.navbar > .container-fluid {
+  background-color: rgba(18, 13, 27, 0.94) !important;
+  border: 1px solid var(--border-subtle);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.navbar .navbar-brand {
+  color: var(--text-main) !important;
+  font-weight: 600;
+}
+
+/* Liens simples (sans .btn) */
+.navbar .nav-link {
+  color: #e4dcf2;
+  border-radius: 0.5rem;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.navbar .nav-link:hover {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Lien actif / bouton principal (fond lavande -> texte sombre forcé) */
+.navbar .btn-primary.nav-link,
+.navbar .nav-link.active {
+  background-color: var(--bs-primary) !important;
+  border-color: var(--bs-primary) !important;
+  color: var(--surface-0) !important;
+  font-weight: 600;
+}
+
+.navbar .btn-primary.nav-link:hover,
+.navbar .nav-link.active:hover {
+  background-color: var(--primary-hover) !important;
+  color: var(--surface-0) !important;
+}
+
+/* Boutons secondaires dans la navbar (fond sombre -> texte clair forcé) */
+.navbar .btn-secondary.nav-link {
+  background-color: var(--surface-3) !important;
+  border-color: var(--border-subtle) !important;
+  color: var(--text-main) !important;
+}
+
+.navbar .btn-secondary.nav-link:hover {
+  background-color: var(--secondary-hover) !important;
+  border-color: var(--border-strong) !important;
+  color: #ffffff !important;
+}
+
+dialog.drawer {
+  background-color: var(--surface-1);
+  color: var(--text-main);
+  border: 1px solid var(--border-subtle);
+}
+
+/* ==========================================================================
+   Effet blur progressif sombre derrière la navbar fixe
+   ========================================================================== */
+.bg-blur {
+  background-color: transparent !important;
+  background: linear-gradient(
+    to bottom,
+    rgba(15, 12, 20, 0.92) 0%,
+    rgba(15, 12, 20, 0) 100%
+  ) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  mask-image: linear-gradient(to bottom, black 50%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, black 50%, transparent 100%);
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   Cartes du stepper
+   ========================================================================== */
+.stepper .card {
+  background-color: var(--surface-2);
+  color: var(--text-main);
+  border: 1px solid var(--border-subtle);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.stepper .card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-strong);
+  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.45);
+}
+
+.stepper .card:active {
+  transform: scale(0.98);
+}
+
+/* ==========================================================================
+   Footer (rappelle le violet profond #201335)
+   ========================================================================== */
+footer.bg-secondary {
+  background: linear-gradient(180deg, var(--brand-deep) 0%, var(--surface-0) 100%) !important;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-subtle);
+}
+
+footer h3 {
+  color: var(--text-main);
+}
+
+dialog.drawer {
+  z-index: 0;
+  top: 10%;
+  width: 69vw;
+  min-width: 300px;    /* Garde un minimum lisible */
+      /* Évite qu'il devienne trop large sur grand écran */
+}
+
+#content {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 200ms ease-in-out, visibility 200ms ease-in-out;
+}
+
+/* État drawer ouvert */
+body:has(dialog.drawer[open]) #content {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}

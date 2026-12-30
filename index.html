@@ -6,64 +6,273 @@
 	<link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
 	<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
 	<link rel="stylesheet" href="asset/css/styles.css" type="text/css">
+  <style>
+
+  </style>
 	<title>[Binome00] SAE-1.03</title>
 </head>
-<body class="container">
-	<h1 class="text-center p-4 mb-10">[Binome00] SAE-1.03</h1>
-	<div class="lg:container">
-	<ol class="stepper">
-      <li class="stepper-item active">
-          <section class="card" style="max-width: 320px">
-           <img src="asset/screenshots/lubuntu_logo.png" class="card-img-top" alt="lubuntu logo">
-           <div class="card-body">
-             <h4 class="card-title">Installation de la VM</h4>
-             <p class="card-text">Les étapes du téléchargements de l'ISO linux jusqu'à le premier démarrage de l'OS</p>
-             <a href="#" class="btn-solid theme-primary">Page réel</a>
-           </div>
-          </section>
-      </li>
-      <li class="stepper-item active">
-          <section class="card" style="max-width: 320px">
-           <img src="asset/screenshots/installing_tools.png" class="card-img-top" alt="lubuntu logo">
-           <div class="card-body">
-             <h4 class="card-title">Installation des paquets</h4>
-             <p class="card-text">Les étapes du téléchargements de l'ISO linux jusqu'à le premier démarrage de l'OS</p>
-             <a href="#" class="btn-solid theme-primary">Page réel</a>
-           </div>
-          </section>
-      </li>
-      <li class="stepper-item">
-          <section class="card" style="max-width: 320px">
-           <img src="asset/screenshots/show_groups_Binome.png" class="card-img-top" alt="lubuntu logo">
-           <div class="card-body">
-             <h4 class="card-title">Création des groupes et utilisateurs</h4>
-             <p class="card-text">Les étapes du téléchargements de l'ISO linux jusqu'à le premier démarrage de l'OS</p>
-             <a href="#" class="btn-solid theme-primary">Page réel</a>
-           </div>
-          </section>
-      </li>
-      <li class="stepper-item">
-          <section class="card" style="max-width: 320px">
-           <img src="asset/screenshots/red_prompt_binome.png" class="card-img-top" alt="lubuntu logo">
-           <div class="card-body">
-             <h4 class="card-title">Customisation du prompt des utilisateurs</h4>
-             <p class="card-text">Les étapes du téléchargements de l'ISO linux jusqu'à le premier démarrage de l'OS</p>
-             <a href="#" class="btn-solid theme-primary">Page réel</a>
-           </div>
-          </section>
-      </li>
-      <li class="stepper-item">
-          <section class="card" style="max-width: 320px">
-           <img src="asset/screenshots/git_init.png" class="card-img-top" alt="lubuntu logo">
-           <div class="card-body">
-             <h4 class="card-title">Création et configuration du repo git</h4>
-             <p class="card-text">Les étapes du téléchargements de l'ISO linux jusqu'à le premier démarrage de l'OS</p>
-             <a href="#" class="btn-solid theme-primary">Page réel</a>
-           </div>
-          </section>
-    </li>
-	</ol>
-	</div>
+<body class="position-relative row" style="margin-top: 3rem;">
+  <div class="container-fluid position-fixed top-0 left-0 right-0 bg-blur z-2" style="width:100%;height:5rem;"></div>
+  <nav class="navbar md:navbar-expand" style="background: rgba(0,0,0,0);">
+    <div class="container-fluid bg-primary p-4 position-fixed top-0 mt-3 start-50 translate-middle-x z-3 shadow rounded-4" style="width: 90%;">
+      <a class="navbar-brand" href="#">Navbar</a>
 
+      <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+      </button>
+
+      <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+        <div class="drawer-header">
+          <h5 class="drawer-title" id="navbarDrawerLabel">Menu</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+        </div>
+        <div class="drawer-body mb-2 md:mb-0">
+          <ul class="nav navbar-nav me-auto">
+            <li class="nav-item">
+              <a class="btn btn-primary nav-link" aria-current="page" href="#home">Accueil</a>
+            </li>
+            <li class="nav-item">
+              <a class="btn btn-secondary nav-link" href="#question-systeme">Question système</a>
+            </li>
+            <li class="nav-item">
+              <a class="btn btn-secondary nav-link" href="#diagramme-gant">Diagramme de Gantt</a>
+            </li>
+            <li class="nav-item">
+              <a class="btn btn-secondary nav-link" href="images.html">Gallerie</a>
+            </li>
+          </ul>
+        </div>
+      </dialog>
+    </div>
+  </nav>
+
+  <div class="container-fluid p-2 lg:p-3 d-flex flex-column lg:flex-row gap-3 align-items-stretch" id="home">
+  <!-- Colonne principale : pleine largeur sur mobile, occupe l'espace restant sur desktop -->
+  <div class="flex-grow-1 bg-1 text-white p-3 lg:p-5 rounded-4 d-flex flex-column gap-3" id="content" style="min-width: 0;">
+    <h1 class="text-center p-3 mb-3">[Binome00] SAE-1.03</h1>
+
+    <div class="container-fluid my-2 p-3 lg:p-4 bg-3 rounded-4" id="presentation">
+      <h2>Présentation</h2>
+      <hr>
+      <p>Bla bla bla</p>
+    </div>
+
+    <div class="container-fluid my-2 p-3 lg:p-4 bg-3 rounded-4" id="question-systeme">
+      <h2>Questions système</h2>
+      <hr>
+
+      <h4>Question 1 : Définition de la virtualisation</h4>
+      <p>
+        La virtualisation est une technologie qui permet de créer des environnements informatiques virtuels (machines virtuelles ou conteneurs) sur une infrastructure matérielle physique, permettant ainsi d'exécuter plusieurs systèmes d'exploitation ou applications sur le même matériel tout en les isolant les uns des autres. Elle maximise l'utilisation des ressources matérielles et offre une flexibilité et une gestion améliorée des environnements informatiques. Il en existe différents types :
+        <br><strong>Virtualisation native (Hyperviseur de type 1)</strong>
+        <br>L'hyperviseur fonctionne directement sur le matériel physique, sans passer par un système d'exploitation hôte. Cela offre une meilleure performance et un contrôle direct des ressources matérielles. Exemples : VMware ESXi, Microsoft Hyper-V.
+      </p>
+
+      <div class="table-responsive">
+        <table class="table table-hover rounded-4">
+          <thead>
+            <tr>
+              <th scope="col">Avantages</th>
+              <th scope="col">Désavantages</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="theme-success">Meilleure performance</td>
+              <td class="theme-danger">Plus complexe à configurer et à maintenir</td>
+            </tr>
+            <tr>
+              <td class="theme-success">Plus sécurisé et stable</td>
+              <td class="theme-danger">Moins flexible que les hyperviseurs de type 2 pour les utilisateurs occasionnels</td>
+            </tr>
+            <tr>
+              <td class="theme-success">Convient aux environnements de production et aux centres de données</td>
+              <td class="theme-danger"></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h4 class="mt-4">Question 2 : Différence entre émulateur, simulateur et outil de virtualisation</h4>
+      <div class="table-responsive">
+        <table class="table table-hover table-striped">
+          <thead class="table-primary">
+            <tr>
+              <th>Caractéristique</th>
+              <th>Émulateur</th>
+              <th>Simulateur</th>
+              <th>Outils de virtualisation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Objectifs</td>
+              <td>Recréer un système complet (matériel et logiciel)</td>
+              <td>Reproduire le comportement d'un système sans son matériel exact</td>
+              <td>Créer plusieurs environnements virtuels sur une seule plateforme physique</td>
+            </tr>
+            <tr>
+              <td>Fonctionnement</td>
+              <td>Exécute des programmes conçus pour une autre plateforme</td>
+              <td>Imitation des actions ou résultats d'un système pour des études ou tests</td>
+              <td>Alloue des ressources matérielles à plusieurs machines virtuelles</td>
+            </tr>
+            <tr>
+              <td>Utilisations principales</td>
+              <td>Exécution de logiciels ou jeux conçus pour d'autres plateformes</td>
+              <td>Études, tests, entraînement, ou formation</td>
+              <td>Isolation de systèmes d'exploitation et gestion des ressources matérielles</td>
+            </tr>
+            <tr>
+              <td>Exemples</td>
+              <td>Émulateur de console de jeu (ex : PlayStation sur PC)</td>
+              <td>Simulateur de vol ou de conduite</td>
+              <td>VMware, VirtualBox, Hyper-V</td>
+            </tr>
+            <tr>
+              <td>Répliques du matériel</td>
+              <td>Oui</td>
+              <td>Non</td>
+              <td>Non, mais utilise les ressources matérielles existantes</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h4 class="mt-4">Question 3 : Type de virtualisation pour VirtualBox, VMware Workstation et Stratus</h4>
+      <div class="table-responsive">
+        <table class="table table-hover table-striped">
+          <thead class="table-primary">
+            <tr>
+              <th>Logiciel</th>
+              <th>Type de virtualisation</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>VirtualBox</td>
+              <td>Virtualisation hébergée (type 2)</td>
+              <td>Fonctionne sur un système d'exploitation hôte, créant des machines virtuelles.</td>
+            </tr>
+            <tr>
+              <td>VMware Workstation</td>
+              <td>Virtualisation hébergée (type 2)</td>
+              <td>Fonctionne sur un système d'exploitation hôte, avec des fonctionnalités avancées pour les professionnels.</td>
+            </tr>
+            <tr>
+              <td>Stratus</td>
+              <td>Virtualisation native (type 1)</td>
+              <td>Utilisé pour des systèmes nécessitant une très grande fiabilité et des temps d'arrêt minimaux.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="container-fluid my-2 p-3 lg:p-4 bg-3 rounded-4" id="diagramme-gant">
+      <h2 class="text-decoration-underline">Diagramme de Gantt</h2>
+      <hr>
+      <img src="asset/screenshots/diagramme.png" class="img-fluid rounded-4" alt="Diagramme de Gantt">
+    </div>
+  </div>
+
+  <!-- Séparateur responsive : horizontal sur mobile, vertical sur desktop -->
+  <hr class="lg:d-none my-2">
+  <div class="vr d-none lg:d-block"></div>
+
+  <!-- Colonne stepper : pleine largeur sur mobile, ~25-30% sur desktop -->
+  <div class="lg:w-25 d-flex justify-content-center" style="min-width: 300px;">
+    <ol class="stepper w-100" style="max-width: 340px;">
+      <li class="stepper-item active">
+        <section class="card">
+          <img src="asset/screenshots/lubuntu_logo.png" class="card-img-top" alt="Logo Lubuntu">
+          <div class="card-body">
+            <h4 class="card-title">Installation de la VM</h4>
+            <p class="card-text">Les étapes du téléchargement de l'ISO Linux jusqu'au premier démarrage de l'OS.</p>
+            <a href="images.html#img1" class="btn-solid theme-primary">Page réelle</a>
+          </div>
+        </section>
+      </li>
+
+      <li class="stepper-item active">
+        <section class="card">
+          <img src="asset/screenshots/installing_tools.png" class="card-img-top" alt="Installation des paquets">
+          <div class="card-body">
+            <h4 class="card-title">Installation des paquets</h4>
+            <p class="card-text">Les étapes du téléchargement de l'ISO Linux jusqu'au premier démarrage de l'OS.</p>
+            <button class="btn-solid theme-primary" type="button" data-bs-toggle="drawer" data-bs-target="#drawer" aria-controls="drawer">En savoir plus</button>
+          </div>
+        </section>
+
+        <dialog class="drawer drawer-start" id="drawer" data-bs-backdrop="false" aria-labelledby="drawerLabel">
+          <div class="drawer-header">
+            <h5 class="drawer-title" id="drawerLabel">Installation des paquets</h5>
+            <button type="button" class="btn-close btn-primary" data-bs-dismiss="drawer" aria-label="Close"></button>
+          </div>
+          <div class="drawer-body">
+            <img src="asset/screenshots/installing_tools.png" class="img-fluid rounded-3 mb-3" alt="Installation des paquets">
+            <p>Content for the translucent drawer goes here. The background blurs and saturates whatever is behind it.</p>
+          </div>
+        </dialog>
+      </li>
+
+      <li class="stepper-item active">
+        <section class="card">
+          <img src="asset/screenshots/show_groups_Binome.png" class="card-img-top" alt="Groupes et utilisateurs">
+          <div class="card-body">
+            <h4 class="card-title">Création des groupes et utilisateurs</h4>
+            <p class="card-text">Les étapes du téléchargement de l'ISO Linux jusqu'au premier démarrage de l'OS.</p>
+            <a href="#" class="btn-solid theme-primary">Page réelle</a>
+          </div>
+        </section>
+      </li>
+
+      <li class="stepper-item active">
+        <section class="card">
+          <img src="asset/screenshots/red_prompt_binome.png" class="card-img-top" alt="Customisation du prompt">
+          <div class="card-body">
+            <h4 class="card-title">Customisation du prompt des utilisateurs</h4>
+            <p class="card-text">Les étapes du téléchargement de l'ISO Linux jusqu'au premier démarrage de l'OS.</p>
+            <a href="#" class="btn-solid theme-primary">Page réelle</a>
+          </div>
+        </section>
+      </li>
+
+      <li class="stepper-item active">
+        <section class="card">
+          <img src="asset/screenshots/git_init.png" class="card-img-top" alt="Configuration du dépôt git">
+          <div class="card-body">
+            <h4 class="card-title">Création et configuration du repo git</h4>
+            <p class="card-text">Les étapes du téléchargement de l'ISO Linux jusqu'au premier démarrage de l'OS.</p>
+            <a href="#" class="btn-solid theme-primary">Page réelle</a>
+          </div>
+        </section>
+      </li>
+    </ol>
+  </div>
+</div>
+  <footer class="bg-secondary mt-10">
+    <div class="container d-flex flex-row text-center p-8 ">
+      <div class="col-6 col-sm-3 border-right border-end">
+        <h3>© 2026-2027 - SAE 1.03</h3>
+        <div class="gap-2">
+          <div class="github-profile-badge" data-user="kaelendev"></div>
+          <div class="github-profile-badge " data-user="AxelC-08"></div>
+        </div>
+        
+        <script src="https://cdn.jsdelivr.net/gh/Rapsssito/github-profile-badge@latest/src/widget.min.js"></script>
+      </div>
+      
+      <div class="col-6 col-sm-3">
+        <h3>Contact</h3>
+        <p><br><img src="asset/icon/compass.svg" alt="compass"> Adresse
+        <br>143 avenue de Versailles 75016 Paris
+        <br><br><img src="asset/icon/telephone.svg" alt="phone"> E-mail
+        <br>PC@u-paris.fr
+        <br><br><img src="asset/icon/reception-4.svg" alt="site"> Site
+        <br><a href="https://u-paris.fr/" target="_blank"><img src="asset/icon/logo.png" alt="logo Paris Cité" width="5%" height="auto"> IUT de Paris - Rives de Seine</a></p>
+      </div>
+  </footer>
 </body>
 </html>
